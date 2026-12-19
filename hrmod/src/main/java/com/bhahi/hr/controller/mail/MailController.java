@@ -1,4 +1,4 @@
-package com.bhahi.hr.controller;
+package com.bhahi.hr.controller.mail;
 
 import com.bhahi.hr.service.imple.communication.EmailService;
 import org.springframework.web.bind.annotation.GetMapping;

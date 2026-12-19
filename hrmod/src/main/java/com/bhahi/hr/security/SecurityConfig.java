@@ -15,8 +15,7 @@ public class SecurityConfig {
         http
             .csrf(csrf -> csrf.disable())   // fine for a stateless REST API
                 .authorizeHttpRequests(auth -> auth
-                        .requestMatchers("/mailing-api", "/error").permitAll()
-                        .anyRequest().authenticated()
+                        .requestMatchers("/mailing-api", "/error", "/ping").permitAll()                        .anyRequest().authenticated()
                 );
         return http.build();
     }
